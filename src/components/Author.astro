@@ -1,0 +1,11 @@
+---
+interface Props {
+  name: string
+}
+
+const { name } = Astro.props as Props
+---
+
+<div itemprop="author" itemscope itemtype="https://schema.org/Person" class="border-t border-athens-gray-100 px-4 pb-5 pt-6">
+  <p itemprop="name" class="text-xs leading-none">{name}</p>
+</div>

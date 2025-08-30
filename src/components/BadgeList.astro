@@ -1,0 +1,13 @@
+---
+interface Props {
+  labels: string[]
+}
+
+const { labels } = Astro.props as Props
+---
+
+<ul class="flex gap-2">
+  {labels.map(label => (
+    <li class="rounded-full px-4 py-1.5 font-medium text-[0.625rem] leading-none text-electric-violet-700 bg-electric-violet-100">{label}</li>
+  ))}
+</ul>

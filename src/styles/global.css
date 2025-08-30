@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sora: "Sora", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --color-electric-violet-50: #f5f2ff;
+  --color-electric-violet-100: #f2eafd;
+  --color-electric-violet-200: #ddd1ff;
+  --color-electric-violet-300: #c5adff;
+  --color-electric-violet-400: #ab7eff;
+  --color-electric-violet-500: #924aff;
+  --color-electric-violet-600: #8725ff;
+  --color-electric-violet-700: #7c19ee;
+  --color-electric-violet-800: #6510c7;
+  --color-electric-violet-900: #540fa3;
+  --color-electric-violet-950: #33066f;
+  --color-athens-gray-50: #fafaf9;
+  --color-athens-gray-100: #e5eaf0;
+  --color-athens-gray-200: #d6dee7;
+  --color-athens-gray-300: #b9c8d7;
+  --color-athens-gray-400: #97acc3;
+  --color-athens-gray-500: #7e93b3;
+  --color-athens-gray-600: #6c7fa4;
+  --color-athens-gray-700: #606f95;
+  --color-athens-gray-800: #525d7b;
+  --color-athens-gray-900: #454e63;
+  --color-athens-gray-950: #2d313e;
+  --color-big-stone-50: #f5f7fa;
+  --color-big-stone-100: #eaedf4;
+  --color-big-stone-200: #cfd9e8;
+  --color-big-stone-300: #a6bad3;
+  --color-big-stone-400: #7593bb;
+  --color-big-stone-500: #5476a3;
+  --color-big-stone-600: #415e88;
+  --color-big-stone-700: #394150;
+  --color-big-stone-800: #2f415d;
+  --color-big-stone-900: #2b394f;
+  --color-big-stone-950: #20293a;
+
+  --shadow-3xl: 8px 8px 20px 0px rgba(85, 85, 85, 0.08);
+}
+
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sora);
+  background-color: var(--color-athens-gray-50);
+  color: var(--color-big-stone-700);
+}

@@ -1,11 +1,23 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import BadgeList from '../components/BadgeList.astro';
+import BlogCard from '../components/BlogCard.astro';
+import Heading from '../components/Heading.astro';
+import Author from '../components/Author.astro';
+import imageArticle from '../assets/Cactus.jpg'
 
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title='Minimal Blog Card | devChallenges.io' description='A blog card component that can be used to display a summary of a blog post, including the title, author, date, and a short description.'>
+	<main class="min-h-full max-w-5xl mx-auto px-4">
+		<section class="flex justify-center items-center min-h-dvh">
+			<BlogCard imgSrc={imageArticle} imgAlt="Cactus in a desert landscape">
+				<BadgeList labels={['Design']} slot="badges" />
+				<Heading title='Embracing Minimalism' description='From minimalist sculptures to minimalist paintings, this blog will inspire you to appreciate the beauty that lies in simplicity.' slot='heading' />
+				<Author name='Annie Spratt' slot='author' />
+			</BlogCard>
+		</section>
+	</main>
 </Layout>

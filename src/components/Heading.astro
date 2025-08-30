@@ -1,0 +1,13 @@
+---
+interface Props {
+  title: string;
+  description: string
+}
+
+const { title, description } = Astro.props as Props
+---
+
+<hgroup class="flex flex-col gap-1.5">
+  <h3 itemprop="name" class="font-semibold text-lg leading-none text-big-stone-950">{title}</h3>
+  <p itemprop="abstract" class="font-light text-sm leading-normal">{description}</p>
+</hgroup>

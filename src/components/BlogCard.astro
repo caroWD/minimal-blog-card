@@ -1,0 +1,19 @@
+---
+interface Props {
+  imgSrc: ImageMetadata
+  imgAlt: string
+}
+
+const { imgSrc, imgAlt } = Astro.props as Props
+---
+
+<article itemscope itemtype="https://schema.org/BlogPosting" itemid="https://www.dataliberate.com/2019/05/14/library-metadata-evolution-final-mile/" class="max-w-[23rem] bg-white rounded-2xl shadow-3xl">
+  <div class="flex flex-col gap-4 px-4 pt-4 pb-5">
+    <figure itemprop="image" itemscope itemtype="https://schema.org/ImageObject" class="overflow-hidden rounded-lg">
+      <img src={imgSrc.src} alt={imgAlt} itemprop="contentUrl" class="w-full h-auto">
+    </figure>
+    <slot name="badges" />
+    <slot name="heading" />
+  </div>
+  <slot name="author" />
+</article>
